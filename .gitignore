@@ -42,3 +42,9 @@ next-env.d.ts
 
 # project specific
 codegraph.txt
+
+# Security Safeguards
+.env.*
+*.key
+*service_account*.json
+*credentials*.json
